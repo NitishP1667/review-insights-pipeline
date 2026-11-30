@@ -68,3 +68,27 @@ from reviews
 WHERE rating IN (1,2)
 GROUP BY rating
 ORDER BY rating;
+
+/* -- 10. How many reviews have a rating of 5? */
+
+SELECT COUNT(*) AS total_reviews
+FROM reviews
+WHERE rating = 5;
+
+/* -- 11. Sentiment counts */
+SELECT sentiment, COUNT(*) AS review_count
+FROM review_insights
+GROUP BY sentiment;
+
+/* -- 12. Average rating by AI sentiment */
+SELECT i.sentiment, ROUND(AVG(r.rating), 2) AS avg_rating, COUNT(*) AS review_count
+FROM review_insights i
+JOIN reviews r ON r.review_id = i.review_id
+GROUP BY i.sentiment;
+
+/* 13. -- 14. Reviews per topic */
+Select topic, COUNT(*) review_count
+FROM review_insights
+GROUP BY topic
+ORDER BY review_count desc;
+
