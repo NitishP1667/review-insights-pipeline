@@ -1,5 +1,2 @@
-import pandas as pd
+#Day:4 Used incremental and Anti-join #
 
-df = pd.read_csv("data/Reviews.csv", nrows=5000)
-print(df.head())
-print(df.info())
