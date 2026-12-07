@@ -1,0 +1,12 @@
+review_insights:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/dbt_reviews.duckdb
+      extensions:
+        - sqlite
+      attach:
+        - path: ../data/reviews.db
+          alias: reviews_db
+          type: sqlite

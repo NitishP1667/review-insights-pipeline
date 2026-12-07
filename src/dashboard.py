@@ -1,9 +1,10 @@
 import sqlite3
+from pathlib import Path
 
 import pandas as pd
 import streamlit as st
 
-DB_PATH = "data/reviews.db"
+DB_PATH = "data/reviews.db" if Path("data/reviews.db").exists() else "demo_data/reviews.db"
 
 st.set_page_config(page_title="Review Insights", layout="wide")
 

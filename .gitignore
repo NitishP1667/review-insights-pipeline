@@ -228,3 +228,9 @@ data/
 =======
 
 >>>>>>> dcdc4930342eb5501c9e49bec66f037b51fd55c1
+
+dbt_project/target/
+dbt_project/logs/
+
+dbt_project/target/
+dbt_project/logs/

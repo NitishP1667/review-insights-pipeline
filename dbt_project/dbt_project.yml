@@ -1,0 +1,12 @@
+name: review_insights
+version: "1.0.0"
+config-version: 2
+profile: review_insights
+model-paths: ["models"]
+
+models:
+  review_insights:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
